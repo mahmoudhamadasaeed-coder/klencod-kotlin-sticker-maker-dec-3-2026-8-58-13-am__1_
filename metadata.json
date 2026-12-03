@@ -1,0 +1,6 @@
+{
+  "name": "Sticker Maker",
+  "description": "Create static, animated, and video WhatsApp stickers in packs of up to 30 stickers, add directly to WhatsApp on your phone, and message the developer in-app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
